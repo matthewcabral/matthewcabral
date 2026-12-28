@@ -14,7 +14,7 @@
 - ⚙️ Skilled in Python, JavaScript/TypeScript, FastAPI, React, AWS, and more
 - 📚 Background in Digital Marketing, System Analysis, and IT
 - 🤝 Open to collaboration, freelancing, or contract roles
-- 🌐 [matheuscabral.com](https://matheuscabral.com) | 📧 [matheuscabralrosa@gmail.com](mailto:matheuscabralrosa@gmail.com)
+- 🌐 [matheuscabralrosa.com](https://matheuscabralrosa.com) | 📧 [matheuscabralrosa@gmail.com](mailto:matheuscabralrosa@gmail.com)
 
 <a href="https://www.python.org/" title="Python"><img src="https://github.com/get-icon/geticon/raw/master/icons/python.svg" alt="Python" width="21px" height="21px"></a>
 <a href="https://en.wikipedia.org/wiki/C_(programming_language)" title="C"><img src="https://github.com/get-icon/geticon/raw/master/icons/c.svg" alt="C" width="21px" height="21px"></a>
@@ -156,7 +156,7 @@ I'm a **Full Stack Developer** with 7+ years of experience and a growing focus o
 Feel free to reach out or connect with me:
 
 - ✉️ [matheuscabralrosa@gmail.com](mailto:matheuscabralrosa@gmail.com)
-- 🌐 [matheuscabral.com](https://matheuscabral.com)
+- 🌐 [matheuscabralrosa.com](https://matheuscabralrosa.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/matheuscabralrosa)
 - 🖥️ [GitHub](https://github.com/matthewcabral)
 
